@@ -382,7 +382,7 @@ MIT © 2026 [Ananthapadmanabhan333](https://github.com/Ananthapadmanabhan333)
 
 <div align="center">
 
-**Built with ⚡ by Axiom Labs**  
-*Transforming civilization's legacy codebase, one AST at a time.*
+**Built by Ananthapadmanabhan**  
+
 
 </div>
